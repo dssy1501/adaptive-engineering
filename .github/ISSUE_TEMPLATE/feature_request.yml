@@ -1,0 +1,24 @@
+name: Feature or improvement
+description: Suggest an improvement to Adaptive Engineering
+title: "[Feature]: "
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: What problem should this solve?
+      description: Describe the real workflow pain, not only the proposed feature.
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed behavior
+    validations:
+      required: false
+  - type: textarea
+    id: example
+    attributes:
+      label: Example natural-language request and ideal response
+    validations:
+      required: false

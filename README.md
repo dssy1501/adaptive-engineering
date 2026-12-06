@@ -1,10 +1,68 @@
-# Adaptive Engineering v0.2.0
-许愿式输入，工程化执行，低成本协作，证据化验收。
+# Adaptive Engineering
 
-将整个 adaptive-engineering 目录安装到支持 SKILL.md 的客户端技能目录；具体位置取决于平台。其他平台可将 SKILL.md 与 references 作为项目指令。无需额外依赖。
+**许愿式输入，工程化执行。**  
+*An adaptive AI engineering workflow for everyone.*
 
-使用示例：使用 adaptive-engineering 接管当前项目；帮我修好串口；我想让机器人自主探索；告诉我在哪里修改速度。
+Adaptive Engineering helps turn informal natural-language ideas into understandable, testable engineering work—without forcing users to write elaborate prompts.
 
-v0.2.0 新增意图编译、意图探索、渐进式交互、代码地图、术语表和人工维护机制，保留科学调试与自适应协作。
+It is designed for everyday AI users as well as developers working on software, embedded systems, robotics, electronics, and hardware/software projects.
 
-限制：这是提示词型 Skill，不提供独立运行时、自动持久化或权限强制。尚未进行真实智能体安装和效果测试。
+## Why
+
+People naturally describe what they want in ordinary language. The burden should not be on every user to become a prompt engineer. An AI assistant should help clarify intent, inspect available context, surface important uncertainty, and convert a goal into a small, verifiable plan.
+
+## What it does
+
+- **Intent Compiler:** separates goals, motivations, constraints, preferences, and proposed implementation details.
+- **Context-first workflow:** inspect accessible project files and prior decisions before asking users to repeat information.
+- **Adaptive collaboration:** shift between learning, collaboration, and bounded execution.
+- **Evidence-driven debugging:** observe, form hypotheses, design minimal experiments, fix, and regression-test.
+- **Human maintainability:** keep code maps, glossaries, clear naming, and practical modification guidance.
+- **Project handover:** record verified state, unresolved questions, test evidence, and next steps.
+
+## Quick start
+
+1. Use a client that supports agent Skills or project instructions.
+2. Install this repository's `SKILL.md` and its `references/` directory according to that client's instructions.
+3. Start with a natural request, for example:
+   - "Use Adaptive Engineering to take over this project."
+   - "I want this robot to explore a room by itself."
+   - "The serial command gets no response; help me debug it."
+   - "Show me where I can change the movement speed myself."
+
+See [installation notes](#installation-notes) and [examples](examples/README.md).
+
+## Installation notes
+
+Skill discovery and directory conventions differ between clients and may change. Follow the current documentation for your agent. Keep `SKILL.md` and the referenced `references/` files together. For clients without Skills support, adapt the content into project-level instructions; do not assume every client automatically loads this folder.
+
+## Design principles
+
+1. Low input cost: users can speak naturally.
+2. Context before questions: inspect what is available.
+3. Ask only decision-changing questions.
+4. State assumptions; never present guesses as facts.
+5. Simple tasks stay simple; complex tasks get a structured workflow.
+6. Tests and evidence determine completion.
+7. Help users understand and maintain the result.
+
+## Limitations
+
+This repository provides instructions and workflow guidance, not a standalone runtime. It cannot guarantee that an agent follows every instruction, access unavailable files or hardware, or persist state unless the host platform provides those capabilities. Real-world hardware behavior must be verified safely on the actual device.
+
+## Contributing and feedback
+
+- [Report a bug](../../issues/new?template=bug_report.yml)
+- [Suggest an improvement](../../issues/new?template=feature_request.yml)
+- Read [CONTRIBUTING.md](CONTRIBUTING.md)
+- Read [CODE_OF_CONDUCT.md](CODE_OF_CONDUCT.md)
+
+Please include the original task, platform/model, expected and actual behavior, and reproducible evidence. Remove secrets and private data.
+
+## License
+
+MIT. See [LICENSE](LICENSE).
+
+## Status
+
+Version 0.2.0. The workflow and test cases are defined, but broad cross-agent effectiveness has not yet been benchmarked. Contributions that include reproducible evaluations are especially valuable.

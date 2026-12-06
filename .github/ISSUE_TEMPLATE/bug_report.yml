@@ -1,0 +1,38 @@
+name: Bug or unexpected behavior
+description: Report a reproducible problem with the Skill
+title: "[Bug]: "
+labels: ["bug"]
+body:
+  - type: textarea
+    id: task
+    attributes:
+      label: What were you trying to do?
+      description: Include your original natural-language request (remove private information).
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Skill version and platform
+      placeholder: "v0.2.0, Codex / Claude Code / other"
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected behavior
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: Actual behavior
+    validations:
+      required: true
+  - type: textarea
+    id: reproduction
+    attributes:
+      label: Steps, logs, or evidence
+      description: Remove secrets, tokens, private code, and personal data.
+    validations:
+      required: false

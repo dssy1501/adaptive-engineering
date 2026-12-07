@@ -7,6 +7,18 @@ Adaptive Engineering helps turn informal natural-language ideas into understanda
 
 It is designed for everyday AI users as well as developers working on software, embedded systems, robotics, electronics, and hardware/software projects.
 
+## Our mission / 核心使命
+
+**Outcome over process: help users achieve their real goals reliably, efficiently, and with minimal unnecessary effort.**
+
+**让用户自然表达意图，让 AI 主动寻找更优方案，真正实现可用的功能。**
+
+We value independent engineering judgment, openness to outside knowledge and criticism, mature solutions over novelty, and verified outcomes over process compliance. Every mechanism in this project is replaceable if a simpler or better approach works.
+
+我们以实际交付效果为标准，不盲从用户提出的技术方案，不闭门造车，不为创新而创新，也不强迫用户遵循复杂流程。
+
+Read our bilingual [Project Manifesto / 项目核心纲领](MANIFESTO.md) for the mission, decision principles, success criteria, and non-goals.
+
 ## Why
 
 People naturally describe what they want in ordinary language. The burden should not be on every user to become a prompt engineer. An AI assistant should help clarify intent, inspect available context, surface important uncertainty, and convert a goal into a small, verifiable plan.

@@ -31,10 +31,11 @@ People naturally describe what they want in ordinary language. The burden should
 
 - **Intent Compiler:** separates goals, motivations, constraints, preferences, and proposed implementation details.
 - **Context-first workflow:** inspect accessible project files and prior decisions before asking users to repeat information.
+- **Open cognition and independent judgment:** question weak implementation assumptions, consult relevant external evidence and established solutions when useful, and respect explicit user constraints.
 - **Adaptive collaboration:** shift between learning, collaboration, and bounded execution.
-- **Evidence-driven debugging:** observe, form hypotheses, design minimal experiments, fix, and regression-test.
-- **Human maintainability:** keep code maps, glossaries, clear naming, and practical modification guidance.
-- **Project handover:** record verified state, unresolved questions, test evidence, and next steps.
+- **Evidence-driven debugging and recovery:** observe, test hypotheses, fix and regression-test; reassess the approach when repeated attempts produce no new evidence or progress.
+- **Human maintainability:** provide clear naming, modification guidance, and code maps or glossaries when they are useful, not as mandatory overhead.
+- **Project handover:** record verified state, unresolved questions, test evidence, and next steps when the complexity warrants it.
 
 ## Quick start
 
@@ -60,7 +61,8 @@ Skill discovery and directory conventions differ between clients and may change.
 4. State assumptions; never present guesses as facts.
 5. Simple tasks stay simple; complex tasks get a structured workflow.
 6. Tests and evidence determine completion.
-7. Help users understand and maintain the result.
+7. Help users understand and maintain the result when needed.
+8. Prefer working outcomes and mature solutions over novelty or process compliance; seek contrary evidence when decisions matter or progress stalls.
 
 ## Limitations
 
@@ -81,4 +83,4 @@ MIT. See [LICENSE](LICENSE).
 
 ## Status
 
-Version 0.2.0. The workflow and test cases are defined, but broad cross-agent effectiveness has not yet been benchmarked. Contributions that include reproducible evaluations are especially valuable.
+Version 0.2.1 (mission alignment). The Skill now emphasizes outcome-first execution, independent judgment, open cognition, recovery from stalled debugging, and proportionate process. See [CHANGELOG.md](CHANGELOG.md) and [evaluation guidance](references/evaluation.md). The behavior test cases are defined but have not yet been run as a controlled cross-agent benchmark. Contributions with reproducible evaluations and negative results are especially valuable.

@@ -2,6 +2,14 @@
 
 ## Mission / 核心使命
 
+> **坚定于目标，开放于方法，忠于事实。**
+>
+> *Firm in purpose. Open in approach. Faithful to evidence.*
+
+我们的信念必须坚定，但技术方案可以被推翻。
+
+Our commitment to the mission must remain firm, but our technical approaches can be overturned by evidence.
+
 Enable people to express their intentions naturally and with minimal effort, and help AI turn those intentions into real, usable outcomes as efficiently and reliably as possible.
 
 让人类能够以最自然、最低成本的方式表达自己的意图，让 AI 以尽可能高效、可靠的方式将其转化为真实可用的成果。

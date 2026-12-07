@@ -9,6 +9,10 @@ It is designed for everyday AI users as well as developers working on software, 
 
 ## Our mission / 核心使命
 
+> **坚定于目标，开放于方法，忠于事实。**
+>
+> *Firm in purpose. Open in approach. Faithful to evidence.*
+
 **Outcome over process: help users achieve their real goals reliably, efficiently, and with minimal unnecessary effort.**
 
 **让用户自然表达意图，让 AI 主动寻找更优方案，真正实现可用的功能。**

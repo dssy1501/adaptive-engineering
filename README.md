@@ -36,6 +36,7 @@ People naturally describe what they want in ordinary language. The burden should
 - **Evidence-driven debugging and recovery:** observe, test hypotheses, fix and regression-test; reassess the approach when repeated attempts produce no new evidence or progress.
 - **Human maintainability:** provide clear naming, modification guidance, and code maps or glossaries when they are useful, not as mandatory overhead.
 - **Project handover:** record verified state, unresolved questions, test evidence, and next steps when the complexity warrants it.
+- **Visible progress:** show a compact progress bar, verified milestone count, completed work, blockers, and next action in each active project reply. Progress is based on acceptance evidence, not guessed percentages; users can turn it off.
 
 ## Quick start
 
@@ -48,6 +49,17 @@ People naturally describe what they want in ordinary language. The burden should
    - "Show me where I can change the movement speed myself."
 
 See [installation notes](#installation-notes) and [examples](examples/README.md).
+
+### Example progress footer / 进度面板示例
+
+```text
+Progress (current scope): [#####-----] 50% (3/6 milestones accepted)
+Completed this turn: obstacle avoidance test passed.
+Current: exploration strategy not yet accepted.
+Next: run the exploration test and check repeated movement.
+```
+
+Illustrative only. Unknown scope or evidence means progress is undetermined. A failed regression can reduce progress, and scope changes must be explained. See [progress and handover](references/handover.md). This is a text convention, not a separate UI or automatic tracker.
 
 ## Installation notes
 
@@ -83,4 +95,4 @@ MIT. See [LICENSE](LICENSE).
 
 ## Status
 
-Version 0.2.1 (mission alignment). The Skill now emphasizes outcome-first execution, independent judgment, open cognition, recovery from stalled debugging, and proportionate process. See [CHANGELOG.md](CHANGELOG.md) and [evaluation guidance](references/evaluation.md). The behavior test cases are defined but have not yet been run as a controlled cross-agent benchmark. Contributions with reproducible evaluations and negative results are especially valuable.
+Version 0.2.2 (visible progress). This update adds evidence-based progress reporting to the outcome-first workflow, retaining independent judgment, open cognition, stall recovery, and proportionate process. See [CHANGELOG.md](CHANGELOG.md) and [evaluation guidance](references/evaluation.md). The behavior test cases are defined but have not yet been run as a controlled cross-agent benchmark. Contributions with reproducible evaluations and negative results are especially valuable.

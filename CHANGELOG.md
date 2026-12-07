@@ -1,5 +1,11 @@
 # Changelog
 
+## [0.2.2] - 2026-12-07
+- Add a compact progress footer to each active project reply by default, including clarifications and blocked turns; allow users to disable or expand it.
+- Compute progress from accepted milestones within an explicit scope; avoid fabricated percentages, unverified completion, and misleading time estimates.
+- Preserve progress across turns when state is available; explain scope changes and regressions, and show undetermined progress when evidence is missing.
+- Extend handover and regression examples. No agent-behavior benchmark results are claimed.
+
 ## [0.2.1] - 2026-12-07
 - Align the Skill with the outcome-first project manifesto: working, verified functionality before process compliance.
 - Require independent engineering judgment and relevant external evidence for consequential decisions; prefer suitable mature solutions over unnecessary custom implementations.
